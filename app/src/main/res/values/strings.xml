@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora Clínica Médica</string>
+
+    <string-array name="menu_options">
+        <item>Antropometría y Nutrición</item>
+        <item>Renal y Electrolitos</item>
+        <item>Pediatría y Líquidos</item>
+        <item>Emergencias y Quemados</item>
+        <item>Licencias Premium y Soporte</item>
+        <item>Legal y Privacidad</item>
+    </string-array>
+
+    <string name="select_category">Seleccione categoría</string>
+
+    <!-- Panel 1 -->
+    <string name="p1_title">Antropometría y Nutrición</string>
+    <string name="p1_age">Edad (años)</string>
+    <string name="p1_sex">Sexo</string>
+    <string name="p1_male">Masculino</string>
+    <string name="p1_female">Femenino</string>
+    <string name="p1_weight">Peso (kg)</string>
+    <string name="p1_height">Altura (cm)</string>
+    <string name="p1_calc">CALCULAR</string>
+
+    <!-- Panel 2 -->
+    <string name="p2_title">Renal y Electrolitos</string>
+    <string name="p2_age">Edad (años)</string>
+    <string name="p2_sex">Sexo</string>
+    <string name="p2_male">Masculino</string>
+    <string name="p2_female">Femenino</string>
+    <string name="p2_weight">Peso (kg)</string>
+    <string name="p2_creatinine">Creatinina (mg/dL)</string>
+    <string name="p2_sodium">Sodio (mEq/L)</string>
+    <string name="p2_chloride">Cloro (mEq/L)</string>
+    <string name="p2_bicarbonate">Bicarbonato (mEq/L)</string>
+    <string name="p2_calcium">Calcio (mg/dL)</string>
+    <string name="p2_albumin">Albúmina (g/dL)</string>
+    <string name="p2_calc">CALCULAR</string>
+
+    <!-- Panel 3 -->
+    <string name="p3_title">Pediatría y Líquidos</string>
+    <string name="p3_age">Edad</string>
+    <string name="p3_unit">Unidad</string>
+    <string name="p3_months">Meses</string>
+    <string name="p3_years">Años</string>
+    <string name="p3_weight">Peso (kg)</string>
+    <string name="p3_dose">Dosis (mg/kg/dosis)</string>
+    <string name="p3_concentration">Concentración (mg/mL)</string>
+    <string name="p3_calc">CALCULAR</string>
+
+    <!-- Panel 4 -->
+    <string name="p4_title">Emergencias y Quemados</string>
+    <string name="p4_fc">Frecuencia Cardíaca (lpm)</string>
+    <string name="p4_pas">Presión Arterial Sistólica (mmHg)</string>
+    <string name="p4_pad">Presión Arterial Diastólica (mmHg)</string>
+    <string name="p4_qt">QT (ms)</string>
+    <string name="p4_weight">Peso (kg)</string>
+    <string name="p4_scq">Superficie Quemada (%SCQ)</string>
+    <string name="p4_calc">CALCULAR</string>
+
+    <!-- Panel 5 -->
+    <string name="p5_title">Licencias Premium - LD SmartLab</string>
+    <string name="p5_device_code">Código de dispositivo:</string>
+    <string name="p5_status">Estado de licencia:</string>
+    <string name="p5_status_default">Licencia Mensual activa (Demostración)</string>
+    <string name="p5_plans">Planes disponibles:\n• Mensual · 300 CUP (30 días)\n• Trimestral · 1000 CUP (90 días)\n• Anual · 1500 CUP (365 días)</string>
+    <string name="p5_key_hint">Clave de activación</string>
+    <string name="p5_activate">Activar licencia</string>
+    <string name="p5_copy_code">Copiar código de dispositivo</string>
+    <string name="p5_copy_support">Copiar datos de soporte</string>
+    <string name="p5_whatsapp">Enviar por WhatsApp</string>
+    <string name="p5_email">Enviar correo</string>
+    <string name="p5_contact">WhatsApp 54693190 · luisdanielramoscorona@outlook.com\nLD SmartLab, Santiago de Cuba, Cuba</string>
+
+    <!-- Panel 6 -->
+    <string name="p6_privacy_title">Política de Privacidad</string>
+    <string name="p6_privacy_text">Esta aplicación es 100% offline. No solicita permisos de Internet, cámara, contactos ni almacenamiento. Los datos introducidos por el usuario (edad, peso, talla, parámetros clínicos) se procesan únicamente en la memoria del dispositivo y no se transmiten ni almacenan en servidores externos. No deben introducirse nombres ni datos identificativos de pacientes.</string>
+    <string name="p6_terms_title">Términos de Uso</string>
+    <string name="p6_terms_text">Herramienta de apoyo clínico y docente. Los cálculos son orientativos y no sustituyen el juicio clínico ni el protocolo médico institucional. El profesional sanitario es responsable de verificar dosis y resultados.</string>
+    <string name="p6_legal_title">Aviso Legal y Autenticidad</string>
+    <string name="p6_legal_text">Aplicación oficial de LD SmartLab. Propietario: Luis Daniel Ramos Corona. Compañía: LD SmartLab, Santiago de Cuba, Cuba. © 2026 LD SmartLab. Todos los derechos reservados.</string>
+    <string name="p6_warning">Advertencia médica: esta aplicación no reemplaza la evaluación profesional. Ante cualquier duda consulte al especialista.</string>
+
+    <string name="error_empty">Complete los campos obligatorios</string>
+    <string name="error_numeric">Valores numéricos inválidos</string>
+    <string name="error_positive">Los valores deben ser mayores a cero</string>
+    <string name="activated_ok">Licencia activada correctamente</string>
+    <string name="activated_empty">Introduzca una clave de activación</string>
+    <string name="copied">Copiado al portapapeles</string>
+</resources>
